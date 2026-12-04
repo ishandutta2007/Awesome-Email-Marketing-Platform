@@ -52,6 +52,7 @@ The sector exhibits **moderate fragmentation with tiered concentration**: while 
 | 8 | **[GetResponse](https://www.getresponse.com/)** | **~$300M - $500M Est. Valuation** (~$75M+ ARR) | $15.60 / month (Email Marketing, 1,000 contacts) | **30-day free trial**: Up to 2,500 contacts and unlimited sending to test autoresponders and builder | Full-funnel digital marketing suite with autoresponders, integrated webinars, conversion landing pages, and AI creators. |
 | 9 | **[Omnisend](https://www.omnisend.com/)** | **~$200M - $300M Est. Valuation** (~$55M+ ARR) | $16.00 / month (Standard, 500 contacts) | **Free tier forever**: Up to 250 contacts & 500 emails/month (plus 60 international SMS credits) | Specialized DTC omnichannel automation with 1-click product pickers, scratch-card coupons, and behavioral push notifications. |
 | 10 | **[Drip](https://www.drip.com/)** | **~$100M - $200M Est. Valuation** (~$35M+ ARR) | $39.00 / month (up to 2,500 contacts) | **14-day free trial**: Full access to all behavioral triggers and automated workflows with up to 2,500 test contacts | Precision revenue attribution and lifecycle sequence orchestration optimized specifically for high-growth online merchants. |
+| 11 | **[Elma](https://elma.sh/)** | **Early-stage** (founder-led, San Francisco) | $5.00 / month (Starter, 7,500 emails/mo) | **Free tier forever**: 1,000 email credits/month, no credit card | Transactional API sends, newsletters and event-triggered lifecycle journeys on one shared contact graph; built for SaaS product teams. |
 
 ---
 
